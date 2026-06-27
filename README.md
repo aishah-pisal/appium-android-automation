@@ -1,4 +1,4 @@
-# Android Mobile UI Automation — SauceLabs My Demo App
+# Android Mobile UI Automation — [SauceLabs My Demo App](https://github.com/saucelabs/my-demo-app-android.git)
 
 End-to-end UI test automation for the SauceLabs My Demo App, built with Appium,
 Python, and pytest using the Page Object Model.
