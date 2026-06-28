@@ -28,7 +28,7 @@ automatically — no manual install needed.
 
 ---
 
-## Running
+## Run
 
 Start the Appium server and connect a device:
 
@@ -37,7 +37,7 @@ appium                 # leave running in its own terminal
 adb devices            # confirm one device is connected
 ```
 
-Then run everything with a single command:
+Then run:
 
 ```bash
 ./run.sh
