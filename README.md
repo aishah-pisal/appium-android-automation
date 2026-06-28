@@ -45,12 +45,6 @@ Then run everything with a single command:
 
 `run.sh` creates a virtual environment, installs dependencies, and runs the suite.
 
-Device name and server URL can be overridden without editing code:
-
-```bash
-DEVICE_NAME="Pixel_7" APPIUM_URL="http://127.0.0.1:4723" ./run.sh
-```
-
 ---
 
 ## Structure
