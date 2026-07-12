@@ -2,6 +2,8 @@ from appium.webdriver.common.appiumby import AppiumBy
 from pages.base_page import BasePage
 
 class CatalogPage(BasePage):
+    """Page object for the product catalog grid; selects products to open their detail screens."""
+
     PRODUCTS = (AppiumBy.ID, "com.saucelabs.mydemoapp.android:id/productIV")
 
     def open_first_product(self):

@@ -2,6 +2,8 @@ from appium.webdriver.common.appiumby import AppiumBy
 from pages.base_page import BasePage
 
 class PaymentPage(BasePage):
+    """Page object for the payment details screen; verifies load state and submits card information."""
+
     TITLE = (AppiumBy.ID, "com.saucelabs.mydemoapp.android:id/enterPaymentTitleTV")
     FULL_NAME = (AppiumBy.ID, "com.saucelabs.mydemoapp.android:id/nameET")
     CARD_NUMBER = (AppiumBy.ID, "com.saucelabs.mydemoapp.android:id/cardNumberET")

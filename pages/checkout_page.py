@@ -2,6 +2,8 @@ from appium.webdriver.common.appiumby import AppiumBy
 from pages.base_page import BasePage
 
 class CheckoutPage(BasePage):
+    """Page object for the shipping address entry screen; verifies load state and submits delivery details."""
+
     TITLE = (AppiumBy.ID, "com.saucelabs.mydemoapp.android:id/checkoutTitleTV")
     FULL_NAME = (AppiumBy.ID, "com.saucelabs.mydemoapp.android:id/fullNameET")
     ADDRESS1 = (AppiumBy.ID, "com.saucelabs.mydemoapp.android:id/address1ET")
